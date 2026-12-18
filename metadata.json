@@ -19,7 +19,7 @@
         "python-mutable-immutable-types"
     ],
     "related": [
-        "",
-        "numpy-array-data-types"
+        "numpy-array-data-types",
+        "python-sets"
     ]
 }
