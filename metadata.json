@@ -1,22 +1,25 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Python: Tuples",
+    "slug": "python-tuples",
+    "description": "An introduction to tuples in Python as an immutable collection.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "python"
     ],
-    "duration": 0,
+    "duration": 4,
     "prerequisites": [
-        "",
-        ""
+        "python-print",
+        "python-variables",
+        "programming-operator-precedence-arithmetic",
+        "programming-lists-arrays",
+        "python-indexing",
+        "python-item-assignment",
+        "python-mutable-immutable-types"
     ],
     "related": [
         "",
-        ""
+        "numpy-array-data-types"
     ]
 }
